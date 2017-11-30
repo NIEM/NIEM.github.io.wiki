@@ -5,6 +5,7 @@
 - [Kramdown](https://kramdown.gettalong.org/syntax.html) - the Markdown parser Jekyll is using.  Enables some additional markdown syntax, like classes.
 - [GH_Pages](https://pages.github.com/) - Hosting the rendered site on GitHUb
 - [Available GH-Pages plugins](https://help.github.com/articles/configuring-jekyll-plugins/) - Information about the Jekyll plugins GitHub will run
+- [Liquid](https://shopify.github.io/liquid/) - Template language used by Jekyll
 
 ## Import the contents of a file
 

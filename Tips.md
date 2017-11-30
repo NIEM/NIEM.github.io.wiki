@@ -6,6 +6,7 @@
 - [GH_Pages](https://pages.github.com/) - Hosting the rendered site on GitHUb
 - [Available GH-Pages plugins](https://help.github.com/articles/configuring-jekyll-plugins/) - Information about the Jekyll plugins GitHub will run
 - [Liquid](https://shopify.github.io/liquid/) - Template language used by Jekyll
+- [Graphviz](http://www.graphviz.org/documentation/) - Used to generate dot diagrams
 
 ## Import the contents of a file
 
@@ -195,3 +196,15 @@ Valid page types are:
 This requires that there be on overview.md, modeling.md, xml.md, and json.md files in the current directory for the links to work.
 
 The button for corresponding to the current page will be disabled.
+
+## Generate diagrams from DOT files
+
+Requires Graphviz to be installed.
+
+```bash
+// Generate filename.dot.png
+dot -O -Tpng filename.dot 
+
+// Generate newfilename.png
+dot -onewfilename.png -Tpng filename.dot
+```

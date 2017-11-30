@@ -128,6 +128,8 @@ Front matter in property/index.md:
 ```
 This creates a "Next Section: Type" button at the bottom of the property index page, linking to the type index page.
 
+Note - there does not seem to be a way to import a variable value into front matter so the value has to be copied each time rather than defined once and referenced.
+
 ## Add a next link
 
 This will create a button at the bottom of the page linking to the given page.

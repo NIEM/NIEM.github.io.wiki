@@ -8,6 +8,17 @@
 - [Liquid](https://shopify.github.io/liquid/) - Template language used by Jekyll
 - [Graphviz](http://www.graphviz.org/documentation/) - Used to generate dot diagrams
 
+## Starting headers
+
+Recommend beginning with H2 headers (`##`) on markdown pages with a front matter title variable because the title will be rendered as a H1 header.
+
+## Generate a table of contents based on headers
+
+```
+- TOC
+{:toc}
+```
+
 ## Import the contents of a file
 
 ```

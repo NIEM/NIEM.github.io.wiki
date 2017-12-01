@@ -16,3 +16,18 @@ That means you need to do your work on your local machine, and share it with oth
 
 Pull requests are welcome. Please merge the latest master commit into your commit, so that it can be easily merged.
 
+# How to publish a local fork
+
+In your forked repo, go to settings and enable GitHub Pages and select the `gh-pages` branch as the source.
+
+To push your local changes in one branch directly to the gh-pages branch of your forked GitHub repo:
+
+```
+git push -f upstream branch:gh-pages
+```
+
+Where `upstream` is the name locally assigned to your GitHub repo and `branch` is the name of the branch you wish to publish.  (Use `git remote -v` to see remote repo names.)
+
+The `-f` flag forces the commit without doing a merge.  This lets you publish alternate branches as needed (e.g., dev-json, dev-training, dev-newfeature) without having to merge them before they are ready.
+
+Go to https://USERNAME.github.io/NIEM.github.io/ to see your site.

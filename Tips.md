@@ -25,7 +25,9 @@ Recommend beginning with H2 headers (`##`) on markdown pages with a front matter
 {% include_relative path %}
 ```
 
-Jekyll does not support [links to parent directories](https://jekyllrb.com/docs/includes/).
+The path should probably be to a markdown file.
+
+Jekyll does not support importing content from [parent directories](https://jekyllrb.com/docs/includes/).
 
 ## Include a file from the _includes directory
 

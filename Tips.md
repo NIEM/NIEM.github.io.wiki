@@ -76,18 +76,9 @@ Add class "table-auto" to the table.
 {:.table-auto}
 ```
 
-## Add a button to copy text from an item
+## Copy button on code blocks
 
-Assign the item a unique ID and include "copybutton.html", passing in the name of the ID.
-
-```
-> Quote text
-{: #quote3 }
-
-{% include copybutton.html id="quote3" %}
-```
-
-Typically used with code blocks.
+Automated - nothing extra required.
 
 ## Add valid styling (green) to a blockquote
 

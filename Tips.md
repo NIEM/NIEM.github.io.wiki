@@ -43,7 +43,7 @@ Pass in a parameter to a template:
 
 ## Add a class to an item
 
-Follow the item with `{:.classname}`.
+Prepend or follow the item with `{:.classname}`.
 
 For example, to add the "table-hover" class to a table:
 
@@ -80,128 +80,82 @@ Add class "table-auto" to the table.
 
 Automated - nothing extra required.
 
-## Add valid styling (green) to a blockquote
+## Add valid styling (green) to a blockquote or unordered list
 
-Add the "valid" class following the blockquote.
+Add the "valid" class.
 
 ```
-> Good text
 {:.valid}
+> Good text
+
+{:.valid}
+- One
+- Two
+- Three
 ```
 
 ## Add invalid styling (red) to a blockquote
 
-Add the "invalid" class following the blockquote.
+Add the "invalid" class.
 
 ```
-> Bad text
 {:.invalid}
+> Bad text
+
+{:.invalid}
+- Wrong1
+- Wrong2
+- Wrong3
 ```
 
-## Add a next section link
+## Sidebar, navigation, and subsection links
 
-This will create a button at the bottom of the page with a link to the index file in a sibling folder.
+Sidebar navigation and previous / next buttons work based off of links set in page front matter.
 
-```
----
-  title: Page name
-  next: foldername
----
-```
+### Basic
 
-The foldername will be used as both the label on the button to the next section, and as the link itself.
-
-Example:
-
-Directory layout:
-
-```
-property/
-  index.md
-type/
-  index.md
-```
-
-Front matter in property/index.md:
+This example is of a page that creates explicit links to four subsections:
 
 ```
 ---
-  title: Property
-  next: type
----
-```
-This creates a "Next Section: Type" button at the bottom of the property index page, linking to the type index page.
-
-Note - there does not seem to be a way to import a variable value into front matter so the value has to be copied each time rather than defined once and referenced.
-
-## Add a next link
-
-This will create a button at the bottom of the page linking to the given page.
-
-Use when linking to something other than the index file in a sibling folder.
-
-```
----
-  title: Page name
-  next: name
-  nextlink: link
+  title: Concepts
+  links: 
+  - url: /model/concepts/namespace/
+  - url: /model/concepts/property/
+  - url: /model/concepts/type/
+  - url: /model/concepts/facet/
 ---
 ```
 
-The next value will be used for the button label; the nextlink value will be used for the link.
+If no links are provided in the page front matter, defaults to folder info.
 
-Example:
+### External links
 
-Directory layout:
-
-```
-json/
-  index.md
-model/
-  property/
-    index.md
-  type/
-    index.md
-```
-
-Front matter in property/index.md:
+In addition to the url, icon, description, and title can also be include.  Preferably, this information should be captured on the pages themselves, but lets info be assigned for external links:
 
 ```
 ---
-  title: Property
-  next: JSON
-  nextlink: ../../json
+  title: Concepts
+  links: 
+  - url: /model/concepts/namespace/
+  - url: /model/concepts/property/
+  - url: /model/concepts/type/
+  - url: /model/concepts/facet/
+  - url: http://www.example.com
+    icon: fa-cog
+    title: My Example
+    description: This page demonstrates ...
 ---
 ```
 
-This creates a "Next: JSON" button at the bottom of the property index page, linking to the JSON index page.
+### List of icon links
 
-## Add training navigation buttons
-
-Add overview, modeling, xml, and json buttons to the bottom of the page with the appropriate links.
-
-Add `training: PAGETYPE` to the page's front matter.
-
-Example:
+Using the front matter set up above, an icon list of subpages can be created by an include rather than recreating the necessary html.
 
 ```
----
-  title: Property
-  training: xml
-  next: type
----
+{% include icon-list.html links=page.links %}
 ```
 
-Valid page types are:
-
-- overview
-- modeling
-- xml
-- json
-
-This requires that there be on overview.md, modeling.md, xml.md, and json.md files in the current directory for the links to work.
-
-The button for corresponding to the current page will be disabled.
 
 ## Generate diagrams from DOT files
 

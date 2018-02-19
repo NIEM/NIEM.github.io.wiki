@@ -31,3 +31,7 @@ Where `upstream` is the name locally assigned to your GitHub repo and `branch` i
 The `-f` flag forces the commit without doing a merge.  This lets you publish alternate branches as needed (e.g., dev-json, dev-training, dev-newfeature) without having to merge them before they are ready.
 
 Go to https://USERNAME.github.io/NIEM.github.io/ to see your site.
+
+# Merge before you push
+
+When collaborating with others on a branch, please merge other people's commits into your branch before pushing your commits to your fork. This will ensure that others can integrate your changes into their own work without excessive work.

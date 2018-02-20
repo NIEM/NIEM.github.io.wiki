@@ -76,6 +76,14 @@ Add class "table-auto" to the table.
 {:.table-auto}
 ```
 
+## Open a link in a new tab
+
+This is a feature provided by Kramdown:
+
+```
+[text](url){:target="_blank"}
+```
+
 ## Copy button on code blocks
 
 Automated - nothing extra required.

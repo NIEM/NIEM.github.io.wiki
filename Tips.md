@@ -41,6 +41,24 @@ Pass in a parameter to a template:
 {% include filename param1="val1" %}
 ```
 
+## Import a CSV as a table
+
+Use custom function "csv-table.html" to import a CSV file as a table.
+
+- Assumes the first row is the header.
+- The CSV file should be stored in the _data directory.
+- The file extension does not need to be included with the filename.
+
+```
+{% include csv-table.html csv=site.data.filename %}
+```
+
+Example:
+
+```
+{% include csv-table.html csv=site.data.model.concepts.repTermsPhrases-simple %}
+```
+
 ## Add a class to an item
 
 Prepend or follow the item with `{:.classname}`.

@@ -9,7 +9,7 @@
 
 ## Status
 
-- Model section in progress
+- Resources section in progress
 - See the [cdmgtri repo](https://cdmgtri.github.io/NIEM.github.io/) for the pages under development
   - [Model section](https://cdmgtri.github.io/NIEM.github.io/model/)
   - [Start of the training section](https://cdmgtri.github.io/NIEM.github.io/training/)

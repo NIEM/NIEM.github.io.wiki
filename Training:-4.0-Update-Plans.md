@@ -1,19 +1,15 @@
 # 4.0 Training Update
 
-* [Status](#status)
+* [Status](#status-and-links)
 * [Background](#background)
-* [Development overview](#development-overview)
-* [Example Property plan](#example-property-plan)
-* [Major training sections](#major-training-sections)
+* [Major sections](#major-sections)
 * [Training Tracks](#training-tracks)
 
-## Status
+## Status and links
 
-- Resources section in progress
-- See the [cdmgtri repo](https://cdmgtri.github.io/NIEM.github.io/) for the pages under development
-  - [Model section](https://cdmgtri.github.io/NIEM.github.io/model/)
-  - [Start of the training section](https://cdmgtri.github.io/NIEM.github.io/training/)
-- See the [model section](https://niem.github.io/model/) on the main site.
+- [Resources section](https://cdmgtri.github.io/NIEM.github.io/training/resources/) in progress
+- See the [cdmgtri repo](https://cdmgtri.github.io/NIEM.github.io/training) for the pages under development
+- [Model section on the main site](https://niem.github.io/model/) on the main site.
 - [Training issue board](https://github.com/NIEM/NIEM.github.io/projects/1)
 
 ## Background
@@ -30,8 +26,7 @@
   - Domain modelers
   - IEPD developers
   - IEPD implementers
-  - Notes
-    - Information for a general audience (what is NIEM?) is covered at https://www.niem.gov
+  - Note: Information for a general audience (what is NIEM?) is covered at https://www.niem.gov
 - Multiple paths through training content
   - no one right way to present the information to users
     - business users vs subject matter experts vs technical users
@@ -51,79 +46,23 @@
   - NIEM model website
   - IEPD refresh (simpler exchange specification)
 
-## Development overview
+## Major sections
 
-- Iterative development (sprints)
-  - Sections and pages will continue to be refined or refactored as needed
-- Per task...
-  - Review existing materials for relevant content
-  - Outline and review plan
-  - Draft section
-  - Refactor or remove existing pages as needed
-  - Post rendered pages to [cdmgtri repo](https://cdmgtri.github.io/NIEM.github.io/)
-    - Reviewers can look preview content without having to clone the repo or run the jekyll build
-  - Note dependencies to fill in later
-  - Review and iterate as needed
-- Deploy approved queued updates to main site periodically
-
-## Example Property plan
-
-- Basic Overview
-  - What they are, semantics
-  - How properties are different than types
-- Basic examples
-  - XML
-  - XSD
-  - JSON
-  - JSON Schema
-- Additional information with examples
-  - elements vs attributes
-  - abstracts
-  - substitution groups
-- Modeling guidelines
-  - element has a complex type
-  - properties are global
-  - table linking...
-    - standard representation terms
-    - definintion opening phrases
-    - typical types
-  - etc.
-- Blank template snippets
-  - XSD
-  - JSON Schema
-- Archives
-  - 3.0 examples
-
-## Major training sections
-
-* [Landing Page](#landing-page)
 * [The Model](#the-model)
 * [Specs](#specs)
 * [Tools](#tools)
-* [IEPDs](#iepds)
-* [References](#references)
-
-### Landing Page
-
-- [About NIEM](https://www.niem.gov) for general information
-- Why NIEM? for a technical audience
-- Sections headers
-- Track headers (relevant content identified for particular kinds of users)
-  - Domain modelers
-  - IEPD developers
-  - IEPD implementers
-
+* [Exchange Artifacts](#exchange-artifacts)
+* [Exchange Development](#exchange-development)
+* [General Resources](#general-resources)
+* [Misc](#misc)
 
 ### The Model
 
-- Overview page
-  - Kinds of models (release, subset, EIEM, exchange)
-- Basics
+- Concepts
   - Properties
   - Types
   - Facets
   - Namespaces
-- NIEM techniques
   - Code sets
   - Augmentations
   - Associations
@@ -146,45 +85,65 @@
 
 ### Specs
 
-- Capture...
+- Sections
+  - NDR
+  - MPD
+  - Conformance
+  - Code Lists
+  - High-Level Version Architecture
+  - CTAS
+  - SIX
+  - UML Profile
+- Comments: capture...
   - an overview of the specs
   - what they are are for
   - who / what they are relevant to
   - where to find them
   - any tool or validation support
-- NDR
-- IEPD
-- Conformance
-- Code Lists
-- High-Level Version Architecture
-- etc
 
 ### Tools
 
-- Keep these brief
+- Sections
+  - SSGT
+  - Movement
+  - ConTesA
+  - Migration Tool
+- Instructions: Keep these brief
 - Place to describe...
   - what the tools do
   - who / what they are for
   - outputs
   - where to find them
   - any key points for use
-- Items
-  - SSGT
-  - Movement
-  - ConTesA
-  - IEPD repo
-  - NIEM-Releases GitHub repo
 
-### IEPDs
+### Exchange Artifacts
 
-- Gather requirements
-- Map, model, etc
-- IEPD artifacts
-- How to check conformance
-- Tool support, process, lifecycle, etc
-- Tips and tricks for implementation
+- Reference schemas
+- Subset schemas (plus wantlist)
+- Extension schemas
+- Exchange schemas
+- Constraint schemas
+- IEPD catalog
+- Change log
+- Readme
+- XML catalogs
+- Sample instances
+- Business rules
+- Conformance report
+- Documentation
 
-### References
+### Exchange Development
+
+- Scenario planning
+- Analyze requirements
+- Map and model
+- Build and validate
+- Assemble and document
+- Publish and implement
+- Comments
+  - Make sure to tie in tool support, relevant specs, etc
+
+### General Resources
 
 - Glossary of common terms
   - NIEM, IEPD, Facet, SSGT, ...
@@ -199,18 +158,29 @@
   - Do I have to update my database
   - etc
 
+### Misc
+
+- Conformance
+- Justice Clearinghouse IEPD registry (https://it.ojp.gov/niss)
+
 ## Training Tracks
 
-### General Information
+* [Landing Page](#landing-page)
+* [Domain Modeler](#domain-modeler)
+* [IEPD Developer](#iepd-developer)
+* [IEPD Implementer](#iepd-implementer)
 
-- Getting started info
-- What's in NIEM
-- Model overview
-- IEPD overview
-- Tools overview
-- Specs overview
+### Landing Page
 
-### Domain Modeling
+- [About NIEM](https://www.niem.gov) for general information
+- Why NIEM? for a technical audience
+- Sections headers
+- Track headers (relevant content identified for particular kinds of users)
+  - Domain modelers
+  - IEPD developers
+  - IEPD implementers
+
+### Domain Modeler
 
 - The Model section
 - Relevant tools

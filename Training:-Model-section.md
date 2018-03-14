@@ -1,3 +1,5 @@
+This page shows the layout of the model section (as of Jan 11, 2018) for use in designing the sidebar / navigation approach for the website.
+
 - Model
   - Concepts
     - Namespaces

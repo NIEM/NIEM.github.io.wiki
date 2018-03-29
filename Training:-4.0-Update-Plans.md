@@ -144,15 +144,6 @@
 - Comments
   - Make sure to tie in tool support, relevant specs, etc
 
-### Domain Development
-
-- Scenario Planning
-- Analyze Requirements
-- Map and Model
-- Build and Validate
-- Submission
-- Harmonization
-
 ### General Resources
 
 - Glossary of common terms

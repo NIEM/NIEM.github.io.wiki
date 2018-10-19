@@ -25,5 +25,9 @@
  
   (from <https://github.com/NIEM/NIEM.github.io/wiki/Installation:-Mac-OS-X>)
 
- Bundle install
-Bundle exec jekyll serve
+- From the command line,
+
+  ```
+  Dir> bundle install
+  Dir> Bundle exec jekyll serve
+  ```

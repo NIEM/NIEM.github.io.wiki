@@ -16,7 +16,6 @@
   Dir> git submodule update
   ```
 
-
 - From the command line, install the right gems:
 
   ```

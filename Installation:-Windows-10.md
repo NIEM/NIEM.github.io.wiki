@@ -9,14 +9,21 @@
   ```
   git clone https://github.com/cchipman6/NIEM.github.io.git site
   ```
+- From the command line, 
+  
+  ```
+  Dir> git submodule init
+  Dir> git submodule update
+  ```
+
 
 - From the command line, install the right gems:
 
   ```
   Dir> gem install github-pages bundler
   ```
-  
+ 
   (from <https://github.com/NIEM/NIEM.github.io/wiki/Installation:-Mac-OS-X>)
 
-- Bundle install
-- Bundle exec jekyll serve
+ Bundle install
+Bundle exec jekyll serve

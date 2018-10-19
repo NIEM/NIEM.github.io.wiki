@@ -1,7 +1,19 @@
-Install current Git version
-Install Jekyll
-Create directory, Put repo in home directory under folder called "r" for repo; e.g., ~/r/niem/github.io/site
- Git checkout out your fork of the NIEM.github.io
-from cmd line, Install the right gems
-$ install github-pages bundler (see https://github.com/NIEM/NIEM.github.io/wiki/Installation:-Mac-OS-X)
+- Install current Git version
+- Install Jekyll
+- Check out your fork of NIEM.github.io:
 
+  Create a directory & cd to it. e.g., put repo in home directory under folder called "r" for repo; e.g., ~/r/niem/github.io/site
+
+  Git clone out your fork of the NIEM.github.io, from the Windows command line:
+
+  ```
+  git clone https://github.com/cchipman6/NIEM.github.io.git site
+  ```
+
+- From the command line, install the right gems:
+
+  ```
+  Dir> gem install github-pages bundler
+  ```
+  
+  (from <https://github.com/NIEM/NIEM.github.io/wiki/Installation:-Mac-OS-X>)

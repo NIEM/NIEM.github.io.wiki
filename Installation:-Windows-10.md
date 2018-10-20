@@ -1,7 +1,7 @@
 How to install and display locally the [NIEM.github.io](https://github.com/NIEM/NIEM.github.io/) repository.
 
-- Install current Git version
-- Install Jekyll
+- Install [Git](https://git-scm.com/download/win)
+- Install [Jekyll](https://jekyllrb.com/docs/installation/windows/)
 - Check out your fork of NIEM.github.io:
 
   Create a directory & cd to it. e.g., put repo in home directory under folder called "r" for repo; e.g., ~/r/niem/github.io/site

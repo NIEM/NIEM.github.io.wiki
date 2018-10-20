@@ -1,3 +1,5 @@
+How to install and display locally the [NIEM.github.io](https://github.com/NIEM/NIEM.github.io/) repository.
+
 - Install current Git version
 - Install Jekyll
 - Check out your fork of NIEM.github.io:

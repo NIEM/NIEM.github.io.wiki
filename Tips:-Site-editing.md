@@ -190,7 +190,8 @@ Example:
 - Link back to the subset-schema page using a relative link (so the link is valid in a fork).
 
 ```bash
-# Load the subset page into a variable.  Match the URL and return the first item from the result array.
+# Load the subset page into a variable.  
+# Match the URL and return the first item from the result array.
 {% assign subsetPage = site.pages 
    | where: "url", "/reference/artifacts/iepd/subset-schema/" | first %}
 

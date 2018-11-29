@@ -191,7 +191,8 @@ Example:
 
 ```bash
 # Load the subset page into a variable.  Match the URL and return the first item from the result array.
-{% assign subsetPage = site.pages | where: "url", "/reference/artifacts/iepd/subset-schema/" | first %}
+{% assign subsetPage = site.pages 
+   | where: "url", "/reference/artifacts/iepd/subset-schema/" | first %}
 
 # Use front matter from the page variable:
 {{ subsetPage.description }}

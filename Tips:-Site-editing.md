@@ -182,6 +182,23 @@ Using the front matter set up above, an icon list of subpages can be created by 
 {% include icon-list.html links=page.links %}
 ```
 
+## Reference page info and front matter from another file
+
+Example: 
+
+- Reference the front matter from the subset-schema page in another file.  
+- Link back to the subset-schema page using a relative link (so the link is valid in a fork).
+
+```bash
+# Load the subset page into a variable.  Match the URL and return the first item from the result array.
+{% assign subsetPage = site.pages | where: "url", "/reference/artifacts/iepd/subset-schema/" | first %}
+
+# Use front matter from the page variable:
+{{ subsetPage.description }}
+
+# Link back to the page using a relative url:
+[Subset schemas]( {{ subsetPage.url | relative_url }} )
+```
 
 ## Generate diagrams from DOT files
 

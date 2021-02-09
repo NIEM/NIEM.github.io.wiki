@@ -1,3 +1,6 @@
+
+### Installation
+
 How to install and display locally the [NIEM.github.io](https://github.com/NIEM/NIEM.github.io/) repository.
 
 - Install [Git](https://git-scm.com/download/win)
@@ -33,7 +36,7 @@ How to install and display locally the [NIEM.github.io](https://github.com/NIEM/
   Dir> bundle exec jekyll serve
   ```
 
-**Slow incremental builds?**
+### Slow incremental builds?
 
 When updating pages during an incremental build (`bundle exec jekyll serve --incremental`), if it takes a minute to regenerate a page rather than 10 seconds, check to see if you are getting the following warning:
 
@@ -45,4 +48,12 @@ To fix this:
 
 1. Add the following line to the end of the Gemfile in the root directory: `gem 'wdm','>=0.1.0' if Gem.win_platform?`
 2. Re-run `bundle install`
+
+### Problem with the eventmachine gem?
+
+If you are using windows
+
+- Go to `C:\Ruby24-x64\lib\ruby\gems\{version of ruby}\gems\eventmachine-xxx-x64-mingw32\lib`
+- Open `eventmachine.rb`
+- Add `require 'em/pure_ruby'` as the first line of code in the file
 

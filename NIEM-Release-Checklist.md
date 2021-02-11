@@ -5,6 +5,8 @@ The following is a checklist for steps to take when updating the niem.github.io 
 - [Update site for a final published release](#update-site-for-a-final-published-release)
 - [Update the home page announcement banner manually](#update-the-home-page-announcement-banner-manually)
 
+> Note: After any kind of change to niem.github.io, check for broken links on the site and on niem.gov.  See the [[Check for broken links|Check-for-broken-links]] wiki page for more.
+
 ## Update site for a new release draft
 
 > For example, update the site for the NIEM 5.0 beta1 draft

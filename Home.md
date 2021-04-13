@@ -11,15 +11,41 @@ If you don't do it this way, links to a page can work inconsistently. Otherwise,
 
 ## How to collaborate
 
-The production website (http://niem.github.io/) is whatever is pushed to the [NIEM repo](https://github.com/NIEM/NIEM.github.io/)'s [master branch](https://github.com/NIEM/NIEM.github.io/tree/master). Only push content that is ready for distribution on the main website.
+The production website (http://niem.github.io/) is built from the latest commit to the [NIEM repo](https://github.com/NIEM/NIEM.github.io/)'s [master branch](https://github.com/NIEM/NIEM.github.io/tree/master). Only push content that is ready for distribution on the main website.
 
-That means you need to do your work on your local machine, and share it with others on your own fork of the NIEM repo.
+Before updating the main site, development and testing should be done on your local machine and on your fork of the NIEM repo.
 
 Pull requests are welcome. Please merge the latest master commit into your commit, so that it can be easily merged.
 
-## How to publish a local fork
+## Stage changes locally
 
-In your forked repo, go to settings and enable GitHub Pages and select the `gh-pages` branch as the source.
+You can build the site locally to test changes as you work before pushing them to GitHub.
+
+Run the following command:
+
+```
+bundle exec jekyll serve --baseurl '' --incremental
+```
+
+Once finished, a localhost URL will be logged to the terminal with your updates.  The "incremental" flag in the command above will cause your local pages to update when you save a file.
+
+See https://jekyllrb.com/docs/usage/ and https://jekyllrb.com/docs/ for more.
+
+## Stage changes to your local fork
+
+Publishing changes to your local fork will let you stage changes so that you and others can see the changes before updating the main site. 
+
+**Enable GitHub Pages**
+
+Set up your fork to build the website off of the "gh-pages" branch.  This branch will be used rather than the "master" branch as used by the main site so that development changes can be tested from any branch before merging updates back into master.  
+
+- In your forked repo on GitHub, go to Settings
+- Click on "Pages" in the sidebar
+- Select the `gh-pages` branch as the source.
+
+**Update your gh-pages branch**
+
+The gh-pages branch can be used like a pointer to the branch that you currently want to test.  You can set it to point to a development branch for one update, to your master branch for another update, and so on.  Make sure your updates are maintained on a separate, persistent branch before moving your gh-pages branch to avoid losing your work.
 
 To push your local changes in one branch directly to the gh-pages branch of your forked GitHub repo:
 
@@ -31,7 +57,7 @@ Where `upstream` is the name locally assigned to your GitHub repo and `branch` i
 
 The `-f` flag forces the commit without doing a merge.  This lets you publish alternate branches as needed (e.g., dev-json, dev-training, dev-newfeature) without having to merge them before they are ready.
 
-Go to https://USERNAME.github.io/NIEM.github.io/ to see your site.
+Go to https://USERNAME.github.io/NIEM.github.io/ to see your site.  Note that it may take about 10 minutes for the site to update.
 
 ## Merge before you push
 

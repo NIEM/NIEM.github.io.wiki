@@ -5,6 +5,7 @@ How to install and display locally the [NIEM.github.io](https://github.com/NIEM/
 
 - Install [Git](https://git-scm.com/download/win)
 - Install [Jekyll](https://jekyllrb.com/docs/installation/windows/)
+  - Note: If you have issues with the devkit installation following the installation of Ruby, remove the recent incomplete MSYS2 install using 'Add or remove programs' and follow the instructions [here](https://www.msys2.org/).
 - Check out your fork of NIEM.github.io:
 
   Create a directory & cd to it. e.g., put repo in home directory under folder called "r" for repo; e.g., ~/r/niem/github.io/site
@@ -53,7 +54,7 @@ To fix this:
 
 If you are using windows
 
-- Go to `C:\Ruby24-x64\lib\ruby\gems\{version of ruby}\gems\eventmachine-xxx-x64-mingw32\lib`
+- Go to `C:\Ruby##-x64\lib\ruby\gems\{version of ruby}\gems\eventmachine-xxx-x64-mingw32\lib`
 - Open `eventmachine.rb`
 - Add `require 'em/pure_ruby'` as the first line of code in the file
 

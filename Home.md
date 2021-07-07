@@ -62,3 +62,12 @@ Go to https://USERNAME.github.io/NIEM.github.io/ to see your site.  Note that it
 ## Merge before you push
 
 When collaborating with others on a branch, please merge other people's commits into your branch before pushing your commits to your fork. This will ensure that others can integrate your changes into their own work without excessive work.
+
+## Local build issues?
+
+If you have trouble building the site locally with jekyll serve, check the following:
+
+- Run `bundle install` to make sure you have the right versions of the dependencies installed.
+
+- **Liquid Exception error after running `bundle exec jekyll serve`**  
+  Check that your version of `bundler` (run `bundler -v` from the command line) is the same as the one listed at the bottom of the `Gemfile.lock` file.

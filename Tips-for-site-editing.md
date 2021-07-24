@@ -183,6 +183,20 @@ Example:
 [Subset schemas]( {{ subsetPage.url | relative_url }} )
 ```
 
+## Use markdown inside HTML blocks
+
+By default, markdown syntax won't be parsed inside HTML blocks, like `<details>` or `<div>`.  Add attribute `markdown="1"` to the HTML element to get Kramdown to process the markdown.
+
+```html
+<details markdown="1">
+  <summary>Click here for more</summary>
+  This is my markdown list:
+  - One
+  - Two
+  - Three
+</details>
+```
+
 ## Generate diagrams from DOT files
 
 Requires Graphviz to be installed.

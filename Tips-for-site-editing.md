@@ -155,25 +155,6 @@ This example is of a page that creates explicit links to four subsections:
 
 If no links are provided in the page front matter, defaults to folder info.
 
-### External links
-
-In addition to the url, icon, description, and title can also be include.  Preferably, this information should be captured on the pages themselves, but lets info be assigned for external links:
-
-```
----
-  title: Concepts
-  links: 
-  - url: /model/concepts/namespace/
-  - url: /model/concepts/property/
-  - url: /model/concepts/type/
-  - url: /model/concepts/facet/
-  - url: http://www.example.com
-    icon: fa-cog
-    title: My Example
-    description: This page demonstrates ...
----
-```
-
 ### List of icon links
 
 Using the front matter set up above, an icon list of subpages can be created by an include rather than recreating the necessary html.

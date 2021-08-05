@@ -3,8 +3,8 @@
 
 - [Jekyll](https://jekyllrb.com/docs/home/) - the site generator
 - [Kramdown](https://kramdown.gettalong.org/syntax.html) - the Markdown parser Jekyll is using.  Enables some additional markdown syntax, like classes.
-- [GH_Pages](https://pages.github.com/) - Hosting the rendered site on GitHUb
-- [Available GH-Pages plugins](https://help.github.com/articles/configuring-jekyll-plugins/) - Information about the Jekyll plugins GitHub will run
+- [GitHub Pages](https://pages.github.com/) - Hosting the rendered site on GitHub
+- [Jekyll plugins for GitHub Pages](https://pages.github.com/versions/) - List of Jekyll plugins that GitHub Pages supports. 
 - [Liquid](https://shopify.github.io/liquid/) - Template language used by Jekyll
 - [Graphviz](http://www.graphviz.org/documentation/) - Used to generate dot diagrams
 

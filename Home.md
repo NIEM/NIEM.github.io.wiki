@@ -71,3 +71,7 @@ If you have trouble building the site locally with jekyll serve, check the follo
 
 - **Liquid Exception error after running `bundle exec jekyll serve`**  
   Check that your version of `bundler` (run `bundler -v` from the command line) is the same as the one listed at the bottom of the `Gemfile.lock` file.
+
+## Update dependencies
+
+Run `bundle update` to update gems and `Gemfile.lock`.
